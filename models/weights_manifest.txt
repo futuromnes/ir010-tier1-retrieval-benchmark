@@ -1,0 +1,30 @@
+# SHA-256, bytes, file. Computed on this machine on 18 December 2026.
+68bae29d62fb8c7d23e98d21fd4662753ddd636e6b62b8a70dfe059a9844f216  557950176  models/embeddinggemma-2-gguf/embeddinggemma-2-BF16.gguf
+2188ac1deca4b77dffefd603c2776a9d76d9d74ec01841392982ebb840b09135  309855456  models/embeddinggemma-2-gguf/embeddinggemma-2-Q8_0.gguf
+dcb79e60fc6ecf35929e37db8a882c666d596725d76543d76d6dfbda133ede8c  557950560  ../embeddinggemma-biomed-eval/models/embeddinggemma-biomed-BF16.gguf
+44360bca3607b80cdac3e4f423f0ba8049eedd9d7181af5897af2880e29f6bbc  309855840  ../embeddinggemma-biomed-eval/models/embeddinggemma-biomed-Q8_0.gguf
+1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477  470641600  models/hf-cache/hub/models--intfloat--multilingual-e5-small/snapshots/614241f622f53c4eeff9890bdc4f31cfecc418b3/model.safetensors
+# Added 18 December 2026. Downloaded anonymously (no token, no sign-in) from huggingface.co. Only the files sentence-transformers needs for the dense model, plus the model card.
+# intfloat/multilingual-e5-base, revision d128750597153bb5987e10b1c3493a34e5a4502a (MIT, not gated)
+f586ab6c734af7b8d14d898bfa7faa886f23b46f86dd1730514309893af13d75  200  models/hf-cache/hub/models--intfloat--multilingual-e5-base/snapshots/d128750597153bb5987e10b1c3493a34e5a4502a/1_Pooling/config.json
+9d129cb0b912b55c7b5378f976a9c35ae4796c80466b659ad63930d8ca090fca  179345  models/hf-cache/hub/models--intfloat--multilingual-e5-base/snapshots/d128750597153bb5987e10b1c3493a34e5a4502a/README.md
+9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4  694  models/hf-cache/hub/models--intfloat--multilingual-e5-base/snapshots/d128750597153bb5987e10b1c3493a34e5a4502a/config.json
+a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7  1112201288  models/hf-cache/hub/models--intfloat--multilingual-e5-base/snapshots/d128750597153bb5987e10b1c3493a34e5a4502a/model.safetensors
+c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04  387  models/hf-cache/hub/models--intfloat--multilingual-e5-base/snapshots/d128750597153bb5987e10b1c3493a34e5a4502a/modules.json
+948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529  57  models/hf-cache/hub/models--intfloat--multilingual-e5-base/snapshots/d128750597153bb5987e10b1c3493a34e5a4502a/sentence_bert_config.json
+cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865  5069051  models/hf-cache/hub/models--intfloat--multilingual-e5-base/snapshots/d128750597153bb5987e10b1c3493a34e5a4502a/sentencepiece.bpe.model
+06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f  280  models/hf-cache/hub/models--intfloat--multilingual-e5-base/snapshots/d128750597153bb5987e10b1c3493a34e5a4502a/special_tokens_map.json
+62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626  17082660  models/hf-cache/hub/models--intfloat--multilingual-e5-base/snapshots/d128750597153bb5987e10b1c3493a34e5a4502a/tokenizer.json
+efb5c0d09722e5fe59a462cd2a9976ee216d55b037597d997cd3fe833216da15  418  models/hf-cache/hub/models--intfloat--multilingual-e5-base/snapshots/d128750597153bb5987e10b1c3493a34e5a4502a/tokenizer_config.json
+# BAAI/bge-m3, revision 5617a9f61b028005a4858fdac845db406aefb181 (MIT, not gated). This revision has no model.safetensors; pytorch_model.bin is the weight file.
+e54c164a07274f2eb45bb724f54a79d1efcc90c41573887cd9a29aeee0597352  191  models/hf-cache/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/1_Pooling/config.json
+0b81ccf9134e5874d620a86e6905062ea999e779c34eb1a7e65eaeb7fe00e450  15822  models/hf-cache/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/README.md
+26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa  687  models/hf-cache/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/config.json
+1eef72430e7194a1e59680e635aed81ffa083f05668dbc5bb1c56c04c0999c38  123  models/hf-cache/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/config_sentence_transformers.json
+84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf  349  models/hf-cache/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/modules.json
+b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38  2271145830  models/hf-cache/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/pytorch_model.bin
+eb9b44b13c0f52a3b3685c3b1cbdea1ba8b04bea123b98f61610048940776eb1  54  models/hf-cache/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/sentence_bert_config.json
+cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865  5069051  models/hf-cache/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/sentencepiece.bpe.model
+8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835  964  models/hf-cache/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/special_tokens_map.json
+21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08  17098108  models/hf-cache/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/tokenizer.json
+a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4  444  models/hf-cache/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/tokenizer_config.json

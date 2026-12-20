@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "Medical Literature Retrieval in English, Hindi, Romanised Hindi and Hinglish: A Frozen-Protocol Benchmark of General and Biomedical Embedding Models"
+type: dataset
+version: "1.0"
+date-released: "2026-12-20"
+authors:
+  - family-names: "Upadhyay"
+    given-names: "Pankaj"
+    orcid: "https://orcid.org/0009-0001-2651-5665"
+    affiliation: "Impossible Research, Futuromnes Lifecraft Biosciences Private Limited, India"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25441545"
+    description: "Zenodo archive record"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+abstract: "150 questions in English, Hindi (Devanagari), Romanised Hindi and Hinglish for known-item retrieval of English medical abstracts, with the frozen protocol, code, raw scores of seven system variants, and all analysis outputs. The primary comparison of a biomedical and a general embedding model file detected no difference in any of the four conditions. Results are specific to this constructed benchmark."
+keywords:
+  - information retrieval
+  - Hindi
+  - Romanised Hindi
+  - Hinglish
+  - code-mixing
+  - embedding models
+  - medical literature
+  - benchmark
+  - null result

@@ -1,0 +1,8 @@
+Medical Literature Retrieval in English, Hindi, Romanised Hindi and Hinglish: code
+Copyright 2026 Pankaj Upadhyay, Impossible Research, Futuromnes Lifecraft Biosciences Private Limited, India
+
+Licensed under the Apache License, Version 2.0. The documents in protocol/ are under CC BY 4.0.
+
+This repository contains no model weights and no abstract texts. The systems it scores are the work
+of their own developers and are obtained from them under their own terms. Nothing here suggests that
+any model developer or data provider took part in or endorsed this study.

@@ -1,0 +1,20 @@
+# Never commit weights, corpus texts, score files, environments or secrets.
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+models/*
+!models/MODELS.md
+!models/weights_manifest.txt
+*.gguf
+*.safetensors
+*.bin
+data/corpus.jsonl
+rebuilt*.jsonl
+scores/
+reproduced/
+*.tsv.gz
+.env
+.env.*
+.DS_Store
